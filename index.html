@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chat con Agente RAG v2.0 - UOCRA</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div id="app-wrapper">
+        <div id="chat-container">
+            <header id="header">
+                <div class="header-title">
+                    <span class="status-indicator"></span>
+                    👷 Agente Documental v2.0
+                </div>
+                <div class="header-subtitle">UOCRA - IA Asistente</div>
+            </header>
+            
+            <main id="messages">
+                <div class="message bot-msg">
+                    <div class="msg-content">¡Hola! Soy tu asistente documental. Pregúntame lo que necesites sobre los archivos procesados.</div>
+                </div>
+            </main>
+            
+            <footer id="input-area">
+                <div class="input-wrapper">
+                    <input type="text" id="userInput" placeholder="Escribe tu consulta aquí..." onkeypress="handleEnter(event)">
+                    <button onclick="sendMessage()" id="sendBtn" aria-label="Enviar mensaje">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="2" x2="11" y2="13"></line><polygon points="22 2 15 22 11 13 2 9 22 2"></polygon></svg>
+                    </button>
+                </div>
+            </footer>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
